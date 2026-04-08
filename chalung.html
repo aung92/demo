@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes, maximum-scale=1.0">
+    <title>HD4STATION | Premium Live TV Streaming</title>
+    <meta name="description" content="HD4STATION - Experience crystal clear HD live TV streaming. Watch your favorite channels 24/7 with zero buffering. Free and premium quality streams.">
+    <meta name="keywords" content="live tv, hd streaming, free tv, bangladesh tv, mirraby, ash tv, online tv">
+    <meta name="author" content="HD4STATION">
+    <meta name="theme-color" content="#00C4B4">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    
+    <!-- Profitable CPM Network Ads -->
+    <script src="https://pl29095811.profitablecpmratenetwork.com/cc/d4/c3/ccd4c362f4552fba4c2d4221a0c17e8d.js"></script>
+    <script src="https://pl29095813.profitablecpmratenetwork.com/72/87/67/72876747c990e7aaa7219db5e118d523.js"></script>
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #05080f;
+            font-family: 'Inter', system-ui, -apple-system, sans-serif;
+            color: #F0F4FF;
+            overflow-x: hidden;
+        }
+
+        /* Animated Background */
+        .bg-gradient {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -2;
+            background: radial-gradient(circle at 20% 50%, rgba(0,196,180,0.08) 0%, rgba(8,12,20,1) 70%);
+        }
+
+        /* Main Container */
+        .landing-container {
+            max-width: 1440px;
+            margin: 0 auto;
+            padding: 0 24px;
+            position: relative;
+            z-index: 1;
+        }
+
+        /* Navigation */
+        .navbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 20px;
+            padding: 24px 0 20px;
+            border-bottom: 1px solid rgba(0,196,180,0.15);
+            margin-bottom: 40px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .logo-icon {
+            width: 48px;
+            height: 48px;
+            background: linear-gradient(135deg, #00C4B4, #7C5CFC);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            color: white;
+            box-shadow: 0 0 25px rgba(0,196,180,0.4);
+            animation: glowPulse 3s infinite;
+        }
+
+        @keyframes glowPulse {
+            0%,100% { box-shadow: 0 0 25px rgba(0,196,180,0.4); }
+            50% { box-shadow: 0 0 45px rgba(0,196,180,0.7); }
+        }
+
+        .logo-text h1 {
+            font-size: 24px;
+            font-weight: 800;
+            background: linear-gradient(135deg, #FFFFFF, #00C4B4);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+
+        .logo-text p {
+            font-size: 12px;
+            color: #6B7E98;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .nav-links a {
+            color: #A8B8CF;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #00C4B4;
+        }
+
+        .live-indicator {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(255,77,77,0.12);
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .live-dot {
+            width: 8px;
+            height: 8px;
+            background: #FF4D4D;
+            border-radius: 50%;
+            animation: pulseLive 1.2s infinite;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 48px;
+            margin-bottom: 60px;
+            align-items: center;
+        }
+
+        .hero-content {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(0,196,180,0.12);
+            padding: 6px 14px;
+            border-radius: 40px;
+            font-size: 12px;
+            font-weight: 600;
+            color: #00C4B4;
+            margin-bottom: 20px;
+        }
+
+        .hero-content h2 {
+            font-size: clamp(32px, 5vw, 56px);
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            background: linear-gradient(135deg, #FFFFFF, #A8B8CF);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero-content p {
+            font-size: 16px;
+            color: #A8B8CF;
+            line-height: 1.6;
+            margin-bottom: 28px;
+            max-width: 500px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 32px;
+            margin-bottom: 32px;
+        }
+
+        .stat {
+            text-align: left;
+        }
+
+        .stat-number {
+            font-size: 28px;
+            font-weight: 800;
+            color: #00C4B4;
+        }
+
+        .stat-label {
+            font-size: 12px;
+            color: #6B7E98;
+        }
+
+        .server-selector {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .server-btn-hero {
+            background: rgba(13,19,32,0.8);
+            border: 1px solid rgba(0,196,180,0.2);
+            padding: 12px 24px;
+            border-radius: 50px;
+            font-size: 14px;
+            font-weight: 600;
+            color: #A8B8CF;
+            cursor: pointer;
+            transition: 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .server-btn-hero.active {
+            background: #00C4B4;
+            color: #080C14;
+            border-color: #00C4B4;
+            box-shadow: 0 0 20px rgba(0,196,180,0.3);
+        }
+
+        .server-btn-hero:hover {
+            transform: translateY(-2px);
+            border-color: #00C4B4;
+        }
+
+        .hero-player {
+            flex: 1;
+            min-width: 300px;
+        }
+
+        .player-card {
+            background: #0D1320;
+            border-radius: 28px;
+            overflow: hidden;
+            border: 1px solid rgba(0,196,180,0.2);
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.5);
+            transition: transform 0.3s;
+        }
+
+        .player-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .player-wrapper {
+            position: relative;
+            background: #000;
+            aspect-ratio: 16 / 9;
+        }
+
+        .player-wrapper iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .stream-label {
+            position: absolute;
+            top: 16px;
+            left: 20px;
+            background: rgba(255,77,77,0.95);
+            backdrop-filter: blur(8px);
+            padding: 6px 16px;
+            border-radius: 40px;
+            font-size: 12px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            z-index: 10;
+        }
+
+        .player-footer {
+            padding: 16px 20px;
+            background: rgba(0,0,0,0.4);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .current-channel {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .channel-badge-sm {
+            width: 32px;
+            height: 32px;
+            background: #1C2A3C;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #00C4B4;
+        }
+
+        .fullscreen-btn {
+            background: rgba(255,255,255,0.05);
+            border: none;
+            padding: 8px 16px;
+            border-radius: 30px;
+            color: #A8B8CF;
+            cursor: pointer;
+            font-size: 12px;
+            transition: 0.2s;
+        }
+
+        .fullscreen-btn:hover {
+            background: #00C4B4;
+            color: #080C14;
+        }
+
+        /* Ad Banner - Top */
+        .ad-top-container {
+            margin: 20px 0 30px;
+            text-align: center;
+        }
+
+        .ad-label {
+            font-size: 10px;
+            color: #4a5a72;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 8px;
+            display: block;
+        }
+
+        .ad-banner {
+            background: rgba(13,19,32,0.4);
+            border-radius: 16px;
+            padding: 8px;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Channels Section */
+        .channels-section {
+            margin: 50px 0;
+        }
+
+        .section-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .section-header h3 {
+            font-size: 22px;
+            font-weight: 700;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-header h3 i {
+            color: #00C4B4;
+        }
+
+        .channel-scroll {
+            overflow-x: auto;
+            overflow-y: hidden;
+            scrollbar-width: thin;
+            padding-bottom: 12px;
+        }
+
+        .channel-scroll::-webkit-scrollbar {
+            height: 5px;
+        }
+
+        .channel-scroll::-webkit-scrollbar-track {
+            background: #1C2A3C;
+            border-radius: 10px;
+        }
+
+        .channel-scroll::-webkit-scrollbar-thumb {
+            background: #00C4B4;
+            border-radius: 10px;
+        }
+
+        .channels-grid {
+            display: flex;
+            gap: 20px;
+            min-width: min-content;
+        }
+
+        .channel-item {
+            flex-shrink: 0;
+            width: 200px;
+            background: #0D1320;
+            border: 1px solid rgba(255,255,255,0.06);
+            border-radius: 24px;
+            padding: 20px 16px;
+            cursor: pointer;
+            transition: all 0.3s cubic-bezier(0.2,0.9,0.4,1.1);
+            text-align: center;
+        }
+
+        .channel-item:hover {
+            transform: translateY(-8px);
+            border-color: #00C4B4;
+            background: rgba(0,196,180,0.08);
+        }
+
+        .channel-item.active {
+            border-color: #00C4B4;
+            background: rgba(0,196,180,0.15);
+            box-shadow: 0 0 20px rgba(0,196,180,0.2);
+        }
+
+        .channel-icon-lg {
+            width: 70px;
+            height: 70px;
+            background: #1C2A3C;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 30px;
+            color: #00C4B4;
+            margin: 0 auto 14px;
+        }
+
+        .channel-item.active .channel-icon-lg {
+            background: #00C4B4;
+            color: #080C14;
+        }
+
+        .channel-name {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .channel-quality {
+            font-size: 11px;
+            color: #30E3A0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        /* Ad Banner - Middle */
+        .ad-middle-container {
+            margin: 40px 0;
+            text-align: center;
+        }
+
+        /* Features Grid */
+        .features-section {
+            margin: 60px 0;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 28px 20px;
+            background: rgba(13,19,32,0.5);
+            border-radius: 24px;
+            border: 1px solid rgba(255,255,255,0.03);
+            transition: 0.3s;
+        }
+
+        .feature-card:hover {
+            border-color: rgba(0,196,180,0.3);
+            transform: translateY(-5px);
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(135deg, rgba(0,196,180,0.15), rgba(124,92,252,0.15));
+            border-radius: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 16px;
+            font-size: 28px;
+            color: #00C4B4;
+        }
+
+        .feature-card h4 {
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+
+        .feature-card p {
+            font-size: 13px;
+            color: #A8B8CF;
+            line-height: 1.5;
+        }
+
+        /* Ad Banner - Bottom */
+        .ad-bottom-container {
+            margin: 40px 0 30px;
+            text-align: center;
+        }
+
+        /* Footer */
+        .footer {
+            padding: 40px 0 30px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 24px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 16px;
+        }
+
+        .social-links a {
+            width: 40px;
+            height: 40px;
+            background: #0D1320;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #00C4B4;
+            transition: 0.2s;
+            text-decoration: none;
+        }
+
+        .social-links a:hover {
+            background: #00C4B4;
+            color: #080C14;
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            font-size: 12px;
+            color: #6B7E98;
+        }
+
+        /* Toast */
+        .toast-message {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: #0D1320;
+            border-left: 3px solid #00C4B4;
+            padding: 12px 20px;
+            border-radius: 14px;
+            color: white;
+            font-size: 13px;
+            font-weight: 500;
+            z-index: 9999;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+            animation: slideIn 0.3s ease;
+        }
+
+        @keyframes slideIn {
+            from { opacity: 0; transform: translateX(50px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+
+        @keyframes pulseLive {
+            0%,100% { opacity: 1; transform: scale(1); }
+            50% { opacity: 0.5; transform: scale(1.2); }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .landing-container { padding: 0 16px; }
+            .navbar { flex-direction: column; text-align: center; }
+            .hero-section { flex-direction: column; }
+            .channel-item { width: 160px; padding: 14px 10px; }
+            .channel-icon-lg { width: 55px; height: 55px; font-size: 24px; }
+            .features-grid { gap: 16px; }
+            .footer { flex-direction: column; text-align: center; align-items: center; }
+            .ad-banner { min-height: 80px; }
+        }
+    </style>
+</head>
+<body>
+<div class="bg-gradient"></div>
+
+<div class="landing-container">
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <div class="logo-icon">
+                <i class="fas fa-broadcast-tower"></i>
+            </div>
+            <div class="logo-text">
+                <h1>HD4STATION</h1>
+                <p>Premium Live TV</p>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Channels</a>
+            <a href="#">Features</a>
+            <div class="live-indicator">
+                <span class="live-dot"></span>
+                <span>24/7 LIVE</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Top Ad Banner -->
+    <div class="ad-top-container">
+        <span class="ad-label">ADVERTISEMENT</span>
+        <div class="ad-banner" id="topAdContainer">
+            <!-- Profitable CPM Network Ad will load here -->
+        </div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="hero-section">
+        <div class="hero-content">
+            <span class="hero-badge"><i class="fas fa-play-circle"></i> LIVE STREAMING</span>
+            <h2>Experience Crystal Clear HD Live TV</h2>
+            <p>Watch your favorite channels in stunning HD quality. Zero buffering, 24/7 uptime, and completely free.</p>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number">2</div>
+                    <div class="stat-label">HD Servers</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" id="liveViewers">1,284</div>
+                    <div class="stat-label">Live Viewers</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">99.9%</div>
+                    <div class="stat-label">Uptime</div>
+                </div>
+            </div>
+            <div class="server-selector" id="heroServerSelector">
+                <button class="server-btn-hero active" data-server="0">
+                    <i class="fas fa-server"></i> Mirraby Stream
+                </button>
+                <button class="server-btn-hero" data-server="1">
+                    <i class="fas fa-tower-broadcast"></i> Ash TV
+                </button>
+            </div>
+        </div>
+        <div class="hero-player">
+            <div class="player-card">
+                <div class="player-wrapper">
+                    <div class="stream-label">
+                        <span class="live-dot"></span>
+                        LIVE NOW
+                    </div>
+                    <iframe id="livePlayerIframe" src="about:blank" allow="fullscreen; autoplay; encrypted-media" allowfullscreen></iframe>
+                </div>
+                <div class="player-footer">
+                    <div class="current-channel" id="currentChannelInfo">
+                        <div class="channel-badge-sm">
+                            <i class="fas fa-play-circle"></i>
+                        </div>
+                        <span id="currentChannelName">Mirraby Stream</span>
+                    </div>
+                    <button class="fullscreen-btn" id="fullscreenBtn">
+                        <i class="fas fa-expand"></i> Fullscreen
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Middle Ad Banner -->
+    <div class="ad-middle-container">
+        <span class="ad-label">SPONSORED CONTENT</span>
+        <div class="ad-banner" id="middleAdContainer">
+            <!-- Profitable CPM Network Ad will load here -->
+        </div>
+    </div>
+
+    <!-- Channels Section -->
+    <div class="channels-section">
+        <div class="section-header">
+            <h3><i class="fas fa-satellite-dish"></i> Available Channels</h3>
+            <span style="font-size: 12px; color: #6B7E98;"><i class="fas fa-arrows-alt-h"></i> Scroll for more →</span>
+        </div>
+        <div class="channel-scroll">
+            <div class="channels-grid" id="channelsGrid"></div>
+        </div>
+    </div>
+
+    <!-- Features Section -->
+    <div class="features-section">
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-tachometer-alt"></i></div>
+                <h4>Ultra-Fast Streaming</h4>
+                <p>Optimized servers for buffer-free experience</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-hdmi"></i></div>
+                <h4>HD Quality</h4>
+                <p>Crystal clear 1080p resolution</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-clock"></i></div>
+                <h4>24/7 Uptime</h4>
+                <p>Always online, always streaming</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                <h4>Mobile Optimized</h4>
+                <p>Watch on any device, anywhere</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bottom Ad Banner -->
+    <div class="ad-bottom-container">
+        <span class="ad-label">PROMOTION</span>
+        <div class="ad-banner" id="bottomAdContainer">
+            <!-- Profitable CPM Network Ad will load here -->
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+        <div class="copyright">
+            © 2024 HD4STATION. Premium Live TV Streaming.
+        </div>
+        <div class="social-links">
+            <a href="#" id="shareFb"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" id="shareTw"><i class="fab fa-twitter"></i></a>
+            <a href="#" id="shareWa"><i class="fab fa-whatsapp"></i></a>
+        </div>
+    </div>
+</div>
+
+<script>
+    (function() {
+        // Server Configuration
+        const SERVERS = [
+            {
+                id: 0,
+                name: 'Mirraby Stream',
+                url: 'https://web.mswott.net/p?url=https%3A%2F%2Fmirraby.mswott.top%2FMSW%2FNai%2Fkhai%2Ffaka.php&__src=https%3A%2F%2Fmirraby.mswott.top%2FMSW%2FNai%2Fkhai%2Ffaka.php&__type=document',
+                icon: 'fa-play-circle',
+                quality: 'HD 1080p'
+            },
+            {
+                id: 1,
+                name: 'Ash TV Bangladesh',
+                url: 'https://web.mswott.net/p?url=http%3A%2F%2F103.144.89.251%2F&__src=http%3A%2F%2F103.144.89.251%2F&__type=document',
+                icon: 'fa-tower-broadcast',
+                quality: 'HD Live'
+            }
+        ];
+
+        let activeServerId = 0;
+        const playerFrame = document.getElementById('livePlayerIframe');
+        const channelsGrid = document.getElementById('channelsGrid');
+        const currentChannelNameSpan = document.getElementById('currentChannelName');
+        const heroServerBtns = document.querySelectorAll('#heroServerSelector .server-btn-hero');
+
+        // Toast notification
+        function showToast(message, type = 'success') {
+            const existing = document.querySelector('.toast-message');
+            if (existing) existing.remove();
+            const toast = document.createElement('div');
+            toast.className = 'toast-message';
+            toast.innerHTML = `<i class="fas ${type === 'success' ? 'fa-check-circle' : 'fa-info-circle'}" style="margin-right: 8px; color: #00C4B4;"></i> ${message}`;
+            document.body.appendChild(toast);
+            setTimeout(() => toast.remove(), 2500);
+        }
+
+        // Load stream
+        function loadStream(serverId) {
+            const server = SERVERS.find(s => s.id === serverId);
+            if (server && playerFrame) {
+                playerFrame.src = server.url;
+                currentChannelNameSpan.innerText = server.name;
+                showToast(`Now playing: ${server.name}`, 'success');
+            }
+        }
+
+        // Switch server
+        function switchServer(serverId) {
+            const server = SERVERS.find(s => s.id === serverId);
+            if (!server) return;
+            
+            activeServerId = serverId;
+            loadStream(serverId);
+            
+            // Update UI
+            heroServerBtns.forEach(btn => {
+                const btnId = parseInt(btn.dataset.server);
+                if (btnId === serverId) {
+                    btn.classList.add('active');
+                } else {
+                    btn.classList.remove('active');
+                }
+            });
+            
+            document.querySelectorAll('.channel-item').forEach(card => {
+                const cardId = parseInt(card.dataset.serverId);
+                if (cardId === serverId) {
+                    card.classList.add('active');
+                } else {
+                    card.classList.remove('active');
+                }
+            });
+        }
+
+        // Build channels grid
+        function buildChannels() {
+            if (!channelsGrid) return;
+            channelsGrid.innerHTML = '';
+            SERVERS.forEach(server => {
+                const card = document.createElement('div');
+                card.className = `channel-item ${server.id === activeServerId ? 'active' : ''}`;
+                card.dataset.serverId = server.id;
+                card.innerHTML = `
+                    <div class="channel-icon-lg">
+                        <i class="fas ${server.icon}"></i>
+                    </div>
+                    <div class="channel-name">${server.name}</div>
+                    <div class="channel-quality">
+                        <i class="fas fa-circle" style="font-size: 6px; color:#30E3A0;"></i> ${server.quality}
+                    </div>
+                `;
+                card.addEventListener('click', () => switchServer(server.id));
+                channelsGrid.appendChild(card);
+            });
+        }
+
+        // Fullscreen functionality
+        function initFullscreen() {
+            const fullscreenBtn = document.getElementById('fullscreenBtn');
+            const playerWrapper = document.querySelector('.player-wrapper');
+            if (fullscreenBtn && playerWrapper) {
+                fullscreenBtn.addEventListener('click', () => {
+                    const iframe = document.getElementById('livePlayerIframe');
+                    if (iframe.requestFullscreen) {
+                        iframe.requestFullscreen();
+                    } else if (playerWrapper.requestFullscreen) {
+                        playerWrapper.requestFullscreen();
+                    }
+                });
+            }
+        }
+
+        // Live viewers counter (dynamic)
+        function initViewerCounter() {
+            const viewerSpan = document.getElementById('liveViewers');
+            if (viewerSpan) {
+                setInterval(() => {
+                    let curr = parseInt(viewerSpan.innerText.replace(/,/g, '')) || 1284;
+                    let change = Math.floor(Math.random() * 15) - 5;
+                    let newVal = Math.max(800, curr + change);
+                    viewerSpan.innerText = newVal.toLocaleString();
+                }, 25000);
+            }
+        }
+
+        // Social sharing
+        function initSocialShare() {
+            const url = encodeURIComponent(window.location.href);
+            const text = encodeURIComponent("Watch HD4STATION Live TV - Premium HD Streaming!");
+            
+            document.getElementById('shareFb')?.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.open(`https://www.facebook.com/sharer/sharer.php?u=${url}`, '_blank');
+            });
+            document.getElementById('shareTw')?.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.open(`https://twitter.com/intent/tweet?text=${text}&url=${url}`, '_blank');
+            });
+            document.getElementById('shareWa')?.addEventListener('click', (e) => {
+                e.preventDefault();
+                window.open(`https://wa.me/?text=${text}%20${url}`, '_blank');
+            });
+        }
+
+        // Hero server buttons
+        function initHeroButtons() {
+            heroServerBtns.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const serverId = parseInt(btn.dataset.server);
+                    if (!isNaN(serverId)) switchServer(serverId);
+                });
+            });
+        }
+
+        // Initialize ads containers - The network scripts will auto-populate
+        function initAds() {
+            console.log("Ad network scripts loaded - ads will appear in designated containers");
+            // The profitablecpmratenetwork scripts automatically detect and fill ad containers
+            // We just need to ensure containers exist
+        }
+
+        // Initialize everything
+        function init() {
+            buildChannels();
+            initHeroButtons();
+            initFullscreen();
+            initViewerCounter();
+            initSocialShare();
+            initAds();
+            
+            // Load default server
+            if (playerFrame && SERVERS[0]) {
+                playerFrame.src = SERVERS[0].url;
+                currentChannelNameSpan.innerText = SERVERS[0].name;
+            }
+            
+            showToast('Welcome to HD4STATION! Enjoy premium live TV.', 'info');
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', init);
+        } else {
+            init();
+        }
+    })();
+</script>
+</body>
+</html>
